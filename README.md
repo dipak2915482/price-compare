@@ -1,4 +1,4 @@
-# Price Compare - RapidAPI Integration (Anslation)
+# Price Compare - RapidAPI Integration
 
 This project demonstrates a React + Vite frontend that integrates with a RapidAPI product/price search API.
 It ships with a safe fallback (mock data) so it works without keys, and is ready to use a real RapidAPI endpoint.
@@ -28,11 +28,3 @@ It ships with a safe fallback (mock data) so it works without keys, and is ready
 - `src/services/rapidApi.js` → where the RapidAPI call is made. It uses `import.meta.env.VITE_RAPIDAPI_KEY` and `VITE_RAPIDAPI_HOST`.
 - `src/App.jsx` → main app wiring the search and results.
 - `src/components/SearchBar.jsx`, `ProductComparison.jsx`, `ProductCard.jsx` → UI components.
-
-## What to include in your Anslation submission
-- Full Name:
-- Email ID:
-- Phone Number:
-- Task Name: Price Compare
-- GitHub: <push this repo>
-- Demo: <Netlify/Vercel link or video>
